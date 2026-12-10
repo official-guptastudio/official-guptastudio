@@ -37,6 +37,20 @@ Our orbit brings together the technologies and tools we are exploring across gam
 
 **Current learning focus:** Python, AI-assisted development, game prototyping and modern web experiences.
 
+## Pac-Man Contribution Graph
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/official-guptastudio/official-guptastudio/output/pacman-contribution-graph.svg" alt="Pac-Man contribution graph" width="100%" />
+</p>
+
+<p align="center">
+  <strong>Gupta Tech Studio</strong> · <em>Games · Apps · AI · Software</em>
+</p>
+
+<p align="center">
+  Arcade mode: ON — contribution activity powers the maze.
+</p>
+
 ## Featured Projects
 
 | Project | What it is | |
