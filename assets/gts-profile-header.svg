@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-label="Gupta Tech Studio — Games, Apps, AI, Software">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-label="Gupta Tech Studio — Games, Apps, AI, Software, Websites">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#06110d"/>
@@ -46,7 +46,7 @@
   <text x="600" y="153" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="800" letter-spacing="3" fill="url(#title)">GUPTA TECH STUDIO</text>
   <path d="M270 180H930" stroke="#2b8058" stroke-width="1"/>
   <path d="M430 180H770" stroke="#6ee7b7" stroke-width="2" filter="url(#softGlow)"/>
-  <text x="600" y="220" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" letter-spacing="5" fill="#d1fae5">GAMES  ·  APPS  ·  AI  ·  SOFTWARE</text>
+  <text x="600" y="220" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" letter-spacing="5" fill="#d1fae5">GAMES  ·  APPS  ·  AI  ·  SOFTWARE  ·  WEBSITES</text>
   <text x="600" y="264" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="3" fill="#86b99d">TURNING IDEAS INTO DIGITAL EXPERIENCES</text>
   <g fill="#34d399" opacity=".9">
     <circle cx="250" cy="153" r="2"/><circle cx="950" cy="153" r="2"/>
