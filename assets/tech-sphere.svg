@@ -44,13 +44,13 @@
       <text x="28" y="-6">ORBITAL TOOLBELT · v.2026</text>
     </g>
     <text y="40" font-family="'Fraunces', 'Playfair Display', Georgia, serif" font-size="56" font-weight="500" font-style="italic" fill="#e8edff" letter-spacing="-1.5" data-slot="name" data-max="12">GUPTA TECH STUDIO</text>
-    <text y="68" font-family="'JetBrains Mono', monospace" font-size="11" fill="#34d399" letter-spacing="3" data-slot="role" data-max="37" data-case="upper">GAMES · APPS · AI · SOFTWARE</text>
+    <text y="68" font-family="'JetBrains Mono', monospace" font-size="11" fill="#34d399" letter-spacing="3" data-slot="role" data-max="37" data-case="upper">GAMES · APPS · AI · SOFTWARE · WEBSITES</text>
 
     <line x1="0" y1="100" x2="380" y2="100" stroke="#1a2238" stroke-width="0.6"/>
 
-    <text y="128" font-family="'JetBrains Mono', monospace" font-size="11" fill="#cbd5e1" data-slot="bio_line_one" data-max="55">Building games, apps and digital tools.</text>
+    <text y="128" font-family="'JetBrains Mono', monospace" font-size="11" fill="#cbd5e1" data-slot="bio_line_one" data-max="55">Building games, apps, websites and digital tools.</text>
     <text y="148" font-family="'JetBrains Mono', monospace" font-size="11" fill="#cbd5e1" data-slot="bio_line_two" data-max="55">Turning creative ideas into working</text>
-    <text y="168" font-family="'JetBrains Mono', monospace" font-size="11" fill="#cbd5e1" data-slot="bio_line_three" data-max="55">experiences through code and design.</text>
+    <text y="168" font-family="'JetBrains Mono', monospace" font-size="11" fill="#cbd5e1" data-slot="bio_line_three" data-max="55">experiences and websites through code and design.</text>
     <text y="188" font-family="'JetBrains Mono', monospace" font-size="11" fill="#cbd5e1" data-slot="bio_line_four" data-max="55">Exploring, learning and improving.</text>
 
     <line x1="0" y1="220" x2="380" y2="220" stroke="#1a2238" stroke-width="0.6"/>
@@ -142,7 +142,7 @@
 
   <!-- Bottom register -->
   <g transform="translate(60,396)" font-family="'JetBrains Mono', monospace" font-size="10" letter-spacing="3" fill="#5a648b">
-    <text>GITHUB.COM/OFFICIAL-GUPTASTUDIO  ·  GAMES  ·  APPS  ·  AI  ·  SOFTWARE</text>
+    <text>GITHUB.COM/OFFICIAL-GUPTASTUDIO  ·  GAMES  ·  APPS  ·  AI  ·  SOFTWARE  ·  WEBSITES</text>
   </g>
   <text x="1140" y="396" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" fill="#a7f3d0" letter-spacing="3">↻ ROTATION T = 22s</text>
 </svg>
