@@ -37,6 +37,23 @@ Our orbit brings together the technologies and tools we are exploring across gam
 
 **Current learning focus:** Python, AI-assisted development, game prototyping and modern web experiences.
 
+## Neural Pulse Lattice
+
+<p align="center">
+  <img src="./assets/neural-pulse-lattice.svg" alt="Gupta Tech Studio — Neural Pulse Lattice" width="100%" />
+</p>
+
+### transmission
+
+Gupta Tech Studio explores games, apps, AI and software—turning ideas into interactive experiences and practical digital projects.
+
+### nodes (currently active)
+
+- `n01` · **GAMES** — Designing interactive game concepts and prototypes.
+- `n02` · **APPS & SOFTWARE** — Building useful digital tools and web experiences.
+- `n03` · **AI EXPLORATION** — Experimenting with AI-assisted workflows and ideas.
+
+
 ## Pac-Man Contribution Graph
 
 <p align="center">
