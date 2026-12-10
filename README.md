@@ -2,11 +2,9 @@
 
 <div align="center">
 
-# GUPTA TECH STUDIO
-
-### GAMES · APPS · AI · SOFTWARE
-
-**Turning ideas into digital experiences.**
+<p align="center">
+  <img src="./assets/gts-profile-header.svg" alt="Gupta Tech Studio — Games, Apps, AI, Software" width="100%" />
+</p>
 
 <br/>
 
