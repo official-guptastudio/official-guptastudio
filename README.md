@@ -1,16 +1,56 @@
-## Hi there 👋
+<!-- GUPTA TECH STUDIO | GitHub Profile README -->
 
-<!--
-**official-guptastudio/official-guptastudio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# GUPTA TECH STUDIO
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### GAMES · APPS · AI · SOFTWARE
+
+**Turning ideas into digital experiences.**
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-Official%20Gupta%20Tech%20Studio-161b22?style=for-the-badge&logo=github)](https://github.com/official-guptastudio)
+[![Projects](https://img.shields.io/badge/Focus-Games%20%7C%20Apps%20%7C%20AI-087f5b?style=for-the-badge)](https://github.com/official-guptastudio?tab=repositories)
+
+</div>
+
+---
+
+## About GTS
+
+**Gupta Tech Studio (GTS)** is a creative technology studio focused on building engaging games, useful applications, and software experiences.
+
+We explore ideas, experiment with technology, and turn concepts into working digital projects.
+
+- 🎮 **Game Development** — interactive worlds and gameplay experiences
+- 📱 **App Development** — practical and creative applications
+- 🤖 **Artificial Intelligence** — exploring AI-powered possibilities
+- 💻 **Software Development** — tools and digital solutions
+
+## Featured Projects
+
+| Project | What it is | |
+|---|---|---|
+| **ANK YUDH** | A number-based game project by GTS. | [View Repository](https://github.com/official-guptastudio/ANK-YUDH-4096-BLOCK-GAME-) |
+| **MAHA YUDH** | A royal-themed Ludo game concept in development. | Coming soon |
+| **AKSHMA Website** | Website for an eco-conscious flower-based fragrance brand. | [Website](https://akshma-official.vercel.app/) · [Repository](https://github.com/official-guptastudio/AKSHMA-WEBSITE) |
+
+## What We're Exploring
+
+- New game mechanics and interactive experiences
+- Modern web design and frontend development
+- AI-assisted development workflows
+- Better, more polished user experiences
+
+## Explore GTS
+
+<div align="center">
+
+[![Repositories](https://img.shields.io/badge/Explore-All%20Repositories-087f5b?style=for-the-badge&logo=github)](https://github.com/official-guptastudio?tab=repositories)
+
+**Built with curiosity. Created with technology.**
+
+*Gupta Tech Studio · GTS*
+
+</div>
