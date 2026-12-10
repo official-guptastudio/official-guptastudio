@@ -13,6 +13,9 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Official%20Gupta%20Tech%20Studio-161b22?style=for-the-badge&logo=github)](https://github.com/official-guptastudio)
 [![Projects](https://img.shields.io/badge/Focus-Games%20%7C%20Apps%20%7C%20AI-087f5b?style=for-the-badge)](https://github.com/official-guptastudio?tab=repositories)
 
+  
+<img src="./assets/tech-sphere.svg" alt="Gupta Tech Studio Tech Sphere" width="100%" />
+
 </div>
 
 ---
@@ -27,6 +30,12 @@ We explore ideas, experiment with technology, and turn concepts into working dig
 - 📱 **App Development** — practical and creative applications
 - 🤖 **Artificial Intelligence** — exploring AI-powered possibilities
 - 💻 **Software Development** — tools and digital solutions
+
+## Tech Sphere
+
+Our orbit brings together the technologies and tools we are exploring across games, apps, AI and software. The outer ring highlights web foundations; the inner rings represent areas we are continuing to explore.
+
+**Current learning focus:** Python, AI-assisted development, game prototyping and modern web experiences.
 
 ## Featured Projects
 
