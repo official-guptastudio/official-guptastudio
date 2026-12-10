@@ -44,7 +44,7 @@
       <text x="28" y="-6">ORBITAL TOOLBELT · v.2026</text>
     </g>
     <text y="40" font-family="'Fraunces', 'Playfair Display', Georgia, serif" font-size="56" font-weight="500" font-style="italic" fill="#e8edff" letter-spacing="-1.5" data-slot="name" data-max="12">GUPTA TECH STUDIO</text>
-    <text y="68" font-family="'JetBrains Mono', monospace" font-size="11" fill="#34d399" letter-spacing="3" data-slot="role" data-max="37" data-case="upper">GAMES · APPS · AI · SOFTWARE · WEBSITES</text>
+    <text y="68" font-family="'JetBrains Mono', monospace" font-size="11" fill="#34d399" letter-spacing="3" data-slot="role" data-max="52" data-case="upper">GAMES · APPS · AI · SOFTWARE · WEBSITES</text>
 
     <line x1="0" y1="100" x2="380" y2="100" stroke="#1a2238" stroke-width="0.6"/>
 
